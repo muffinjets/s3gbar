@@ -695,8 +695,7 @@ window.randomizerTable = [
     "requirements": {
       "and": [
         "Fairy Spell Book",
-        "Yeti Lamp",
-        "Ice Fairy Scroll"
+        "Yeti Lamp"
       ]
     }
   },
